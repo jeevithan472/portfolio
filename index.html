@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeevithan | Home</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { 
+            background: radial-gradient(circle at center, #1e272e, #0f1418); 
+            color: #fff; 
+            min-height: 100vh; 
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Animated Background Elements */
+        .bg-glow {
+            position: absolute; width: 300px; height: 300px; background: rgba(26, 188, 156, 0.1);
+            filter: blur(100px); border-radius: 50%; top: 20%; left: 10%; animation: float 8s infinite ease-in-out;
+        }
+        .bg-glow2 {
+            position: absolute; width: 250px; height: 250px; background: rgba(52, 152, 219, 0.1);
+            filter: blur(80px); border-radius: 50%; bottom: 20%; right: 10%; animation: float 6s infinite ease-in-out reverse;
+        }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-30px); } }
+
+        header { background: rgba(44, 62, 80, 0.9); backdrop-filter: blur(10px); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-around; align-items: center; max-width: 1200px; margin: 0 auto; padding: 20px; }
+        nav h1 { font-size: 1.5rem; color: #1abc9c; font-weight: 700; letter-spacing: 1px; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { color: #fff; text-decoration: none; font-weight: 600; font-size: 1.05rem; transition: 0.3s; }
+        nav ul li a:hover, nav ul li a.active { color: #1abc9c; border-bottom: 2px solid #1abc9c; padding-bottom: 5px; }
+
+        .hero { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; text-align: center; padding: 0 20px; z-index: 10; position: relative; }
+        
+        .profile-img {
+            width: 160px; height: 160px; border-radius: 50%; 
+            object-fit: cover; 
+            object-position: center 15%; /* Added to slide the photo down and show your face clearly */
+            margin-bottom: 25px;
+            border: 4px solid #1abc9c; box-shadow: 0 0 20px rgba(26, 188, 156, 0.4);
+            animation: zoomIn 1s ease-out;
+        }
+
+        .hero h2 { font-size: 3rem; margin-bottom: 10px; animation: fadeInUp 1s ease-out 0.2s both; }
+        .hero .tagline { font-size: 1.4rem; color: #1abc9c; font-weight: 600; margin-bottom: 20px; animation: fadeInUp 1s ease-out 0.4s both; }
+        .hero .bio { max-width: 650px; font-size: 1.1rem; color: #cbd5e1; line-height: 1.8; animation: fadeInUp 1s ease-out 0.6s both; }
+
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes zoomIn { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+
+        footer { background: #0b0f12; text-align: center; padding: 20px; color: #7f8c8d; font-size: 0.9rem; position: absolute; width: 100%; bottom: 0; }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div><div class="bg-glow2"></div>
+
+    <header>
+        <nav>
+            <h1>Jeevithan</h1>
+            <ul>
+                <li><a href="index.html" class="active">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="IMG-20241215-WA0024.jpg" alt="Jeevithan" class="profile-img">
+        <h2>Hi, I'm Jeevithan</h2>
+        <div class="tagline">Web Developer & Automation Specialist</div>
+        <p class="bio">
+            I am a 19-year-old tech enthusiast currently studying at <strong>Orrs Hill Vivekanantha College</strong>. 
+            I hold professional <strong>Diplomas in both IT and English</strong>, allowing me to build comprehensive web layouts, configure intelligent automations, and engineer custom Arduino hardware environments.
+        </p>
+    </section>
+
+    <footer><p>&copy; 2026 Jeevithan. All rights reserved.</p></footer>
+</body>
+</html>
